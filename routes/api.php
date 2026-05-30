@@ -14,4 +14,6 @@ Route::post('/login', [AuthController::class, 'login']);
 // Pastikan di dalam middleware 'auth:sanctum' jika ingin membatasi akses ke user login saja
 Route::middleware('auth:sanctum')->group(function () {
     Route::post('/attendance/upload', [AttendanceController::class, 'upload']);
+    Route::get('/attendance/history', [AttendanceController::class, 'history']);
+    Route::get('/attendance/today', [AttendanceController::class, 'todayStatus']);
 });
