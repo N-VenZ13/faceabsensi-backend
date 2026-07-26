@@ -10,11 +10,11 @@ class UserSeeder extends Seeder
 {
     public function run(): void
     {
-        User::create([
-            'name' => 'Budi Santoso',
-            'email' => 'budi@notaris.com',
-            'password' => Hash::make('password123'),
-            'role' => 'staff',  
-        ]);
+        // User::create([
+        //     'name' => 'Budi Santoso',
+        //     'email' => 'budi@notaris.com',
+        //     'password' => Hash::make('password123'),
+        //     'role' => 'staff',  
+        // ]);
     }
 }

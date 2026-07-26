@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\Api\AttendanceController;
 use App\Http\Controllers\Api\AuthController;
+use App\Http\Controllers\Api\ReportController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
@@ -16,4 +17,5 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::post('/attendance/upload', [AttendanceController::class, 'upload']);
     Route::get('/attendance/history', [AttendanceController::class, 'history']);
     Route::get('/attendance/today', [AttendanceController::class, 'todayStatus']);
+    Route::post('/report', [ReportController::class, 'store']);
 });
